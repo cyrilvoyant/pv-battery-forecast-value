@@ -1,0 +1,12 @@
+# data and heavy outputs: see data/README.md
+data/raw
+data/processed
+results/runs*
+results/previsions_E1
+
+# caches
+__pycache__
+*.pyc
+*.asv
+*.mat
+.ipynb_checkpoints

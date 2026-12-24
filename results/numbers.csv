@@ -1,0 +1,103 @@
+where,what,value
+"Main experiment, 12 panel homes","median eta over all tariffs, ELMQ",0.65
+"Main experiment, 12 panel homes","median eta over all tariffs, RBS",0.14
+"Main experiment, 12 panel homes","median eta over all tariffs, LP-pred",0.56
+"Main experiment, 12 panel homes","stored parameters of ELM^Q, 3k neurons (thousands)",753
+"Main experiment, 12 panel homes","median eta, DynEU, RBS",0.66
+"Main experiment, 12 panel homes","median eta, DynEU, ELMQ",0.56
+"Main experiment, 12 panel homes","median eta, DynEU, LP-pred",0.45
+"Main experiment, 12 panel homes","median eta, SpotEU, ELMQ",0.68
+Both sets of homes,lowest median eta of ELM^Q over the four families,0.54
+Both sets of homes,highest median eta of ELM^Q over the four families,0.69
+"Rule against plan, DynEU","homes (of 12) where RBS is ahead of LP-pred, panel homes",11
+"Rule against plan, DynEU","p of the paired Wilcoxon test, panel homes",0.03
+"Rule against plan, DynEU","homes (of 12) where RBS is ahead of LP-pred, new homes",11
+"Rule against plan, DynEU","p of the paired Wilcoxon test, new homes",0.003
+Attainable saving,lowest median over families and sets of homes (EUR a year),230
+Attainable saving,highest median over families and sets of homes (EUR a year),775
+"Australian tariffs, panel homes","median eta, DynAU, ELMQ",0.64
+"Australian tariffs, panel homes","median eta, DynAU, LP-pred",0.54
+"Australian tariffs, panel homes","median eta, SpotAU, ELMQ",0.56
+"Australian tariffs, panel homes","median eta, SpotAU, LP-pred",0.56
+"Australian tariffs, panel homes",DynAU: homes (of 12) where ELM^Q is ahead of LP-pred,12
+"Australian tariffs, panel homes",DynAU: p of ELM^Q against LP-pred,<0.001
+"Australian tariffs, new homes","median eta, DynAU, ELMQ",0.64
+"Australian tariffs, new homes","median eta, DynAU, LP-pred",0.54
+"Australian tariffs, new homes","median eta, SpotAU, ELMQ",0.54
+"Australian tariffs, new homes","median eta, SpotAU, LP-pred",0.56
+"Australian tariffs, new homes",DynAU: homes (of 12) where ELM^Q is ahead of LP-pred,12
+"Australian tariffs, new homes",DynAU: p of ELM^Q against LP-pred,<0.001
+"Australian tariffs, panel homes","median eta, DynAU, LP-pred with ridge parameters chosen on the prices of 2024",0.48
+"Australian tariffs, panel homes","median eta, SpotAU, LP-pred with ridge parameters chosen on the prices of 2024",0.47
+"Australian tariffs, panel homes",SpotAU: median gain of eta when the current price is known,0.06
+Battery use,"equivalent full cycles a year, median, DynEU, RBS",71
+Battery use,"equivalent full cycles a year, median, DynEU, ELMQ",79
+Battery use,"equivalent full cycles a year, median, DynEU, LP-perfect",269
+Battery use,"equivalent full cycles a year, median, SpotAU, LP-pred",1105
+Battery use,"equivalent full cycles a year, median, SpotAU, LP-perfect",1095
+Battery use,"saving per cycle (EUR), median, DynEU, RBS",1.74
+Battery use,"saving per cycle (EUR), median, SpotAU, LP-perfect",0.68
+"12 new homes, frozen settings","median eta, DynEU, RBS",0.70
+"12 new homes, frozen settings","median eta over all tariffs, ELM^Q",0.65
+"12 new homes, frozen settings","p of ELM^Q against RBS, DynEU",0.20
+"Network size, all tariffs","median eta of ELM^Q, panel, 3000 neurons",0.66
+"Network size, all tariffs","median eta of ELM^Q, panel, 20000 neurons",0.69
+"Network size, all tariffs","largest gap between panel and new homes, 300 to 20k neurons (rounded up)",0.02
+"ELM^Q-ahead, same price forecasts as LP-pred, panel","median eta, SpotEU, ELMQ",0.68
+"ELM^Q-ahead, same price forecasts as LP-pred, panel","median eta, SpotEU, ELMQ-ahead",0.84
+"ELM^Q-ahead, same price forecasts as LP-pred, panel","median eta, SpotAU, ELMQ-ahead",0.53
+Forecasts,largest gap between SISO and MIMO scores (rounded up),0.03
+Forecasts,first horizon where the Australian price forecast beats persistence (h),2
+"Cost of the forecast errors, alpha = 1","median loss of eta, DynEU, demand",0.50
+"Cost of the forecast errors, alpha = 1","median loss of eta, DynEU, pv",0.10
+"Cost of the forecast errors, alpha = 1","median loss of eta, DynEU, all",0.51
+"Cost of the forecast errors, alpha = 1","median loss of eta, DynAU, prices",0.19
+"Cost of the forecast errors, alpha = 1","median loss of eta, DynAU, all",0.22
+"Cost of the forecast errors, alpha = 1","median loss of eta, SpotAU, prices",0.16
+"Cost of the forecast errors, alpha = 1","median loss of eta, SpotAU, all",0.16
+"Cost of the forecast errors, alpha = 1","median eta with perfect forecasts over 24 h, lowest family",0.99
+"Cost of the forecast errors, alpha = 1","loss with the real forecasts, DynAU",0.46
+"Cost of the forecast errors, alpha = 1","loss with the real forecasts, SpotAU",0.44
+"Cost of the forecast errors, alpha = 1","loss with the real forecasts, DynEU",0.55
+"Cost of the forecast errors, alpha = 1","nRMSE of the real forecasts, demand",0.87
+"Cost of the forecast errors, alpha = 1","nRMSE of the drawn errors, demand",0.58
+"Cost of the forecast errors, alpha = 1","nRMSE of the real forecasts, pv",0.71
+"Cost of the forecast errors, alpha = 1","nRMSE of the drawn errors, pv",0.70
+"Cost of the forecast errors, alpha = 1","NICE_Sigma of the real forecasts, Australian spot price",0.79
+"Cost of the forecast errors, alpha = 1","NICE_Sigma of the drawn errors, Australian spot price",0.76
+"LP-live, measured demand and PV","median eta, DynEU, panel homes",0.93
+"LP-live, measured demand and PV","median eta, DynEU, new homes",0.90
+"LP-live, measured demand and PV","eta, SpotAU",0.49
+Dynamic German tariff,purchase price minus export price (EUR/kWh),0.30
+"Dynamic German tariff, 24 homes",share of the loss of LP-pred due to battery energy sold back (%),69
+"Example day, home 261",energy sold back by LP-pred (kWh),0.9
+"Example day, home 261",its export price (EUR/kWh),0.10
+"Example day, home 261",its value at home (EUR/kWh),0.40
+Pooled homes,number of groups,49
+Pooled homes,"median nRMSE 24 h ahead, demand, 1 home",0.82
+Pooled homes,"median nRMSE 24 h ahead, demand, 24 homes",0.21
+Pooled homes,"median nRMSE 24 h ahead, pv, 1 home",0.74
+Pooled homes,"median nRMSE 24 h ahead, pv, 24 homes",0.59
+Pooled homes,"median eta, DynEU, RBS, 24 homes",0.67
+Pooled homes,"median eta, DynEU, LP-pred, 24 homes",0.82
+"Predictability of the demand, DynEU","Spearman correlation of eta with the error, RBS",-0.15
+"Predictability of the demand, DynEU","gain of eta when the error is halved, RBS",0.03
+"Predictability of the demand, DynEU","Spearman correlation of eta with the error, ELMQ",-0.29
+"Predictability of the demand, DynEU","gain of eta when the error is halved, ELMQ",0.06
+"Predictability of the demand, DynEU","Spearman correlation of eta with the error, LP-pred",-0.91
+"Predictability of the demand, DynEU","gain of eta when the error is halved, LP-pred",0.20
+"Predictability of the demand, DynEU","cases where LP-pred is ahead of both others, 1 home",2 of 24
+"Predictability of the demand, DynEU","cases where LP-pred is ahead of both others, 4 homes",5 of 8
+"PV multiplied by 4, dynamic German tariff, 24 homes","median eta, RBS",0.85
+"PV multiplied by 4, dynamic German tariff, 24 homes","median eta, LP-pred",0.68
+"PV multiplied by 4, dynamic German tariff, 24 homes",homes where RBS is ahead of LP-pred,24 of 24
+"PV multiplied by 4, dynamic German tariff, 24 homes",median loss of eta when only the PV forecast is wrong,0.22
+"PV multiplied by 4, dynamic German tariff, 24 homes",median loss of eta when only the demand forecast is wrong,0.29
+"RBS, 12 panel homes","days when the battery is full, median home (%)",0.3
+"RBS, 12 panel homes","PV generation, median home (kWh a day)",4.0
+Repeated prices,"ELM^Q, European tariffs: median loss of eta when they are hidden",0.01
+Repeated prices,"ELM^Q, European tariffs: largest loss of eta",0.02
+Repeated prices,"ELM^Q, European tariffs: number of cases","12 cases, 4 homes"
+Repeated prices,"LP-pred, SpotAU: eta with the repeated prices",0.63
+Repeated prices,"LP-pred, SpotAU: eta when they are hidden",0.52
+Repeated prices,home 4 trained again on a PC: largest cost difference with the campaign (EUR),4e-05

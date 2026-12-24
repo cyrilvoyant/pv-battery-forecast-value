@@ -1,0 +1,37 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "pv-battery-forecast-value: when does forecasting pay off for a home PV-battery system? (MATLAB and Python)",
+  "description": "Code, settings and results of a comparison of a simple rule, a policy learned offline and forecast-based predictive control for residential PV-battery systems, under eight European and Australian tariffs.",
+  "codeRepository": "https://github.com/cyrilvoyant/pv-battery-forecast-value",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Cyril",
+      "familyName": "Voyant",
+      "@id": "https://orcid.org/0000-0003-0242-7377",
+      "affiliation": {"@type": "Organization", "name": "Mines Paris - PSL University, Centre O.I.E."}
+    },
+    {
+      "@type": "Person",
+      "givenName": "Milan",
+      "familyName": "Despotovic",
+      "@id": "https://orcid.org/0000-0003-3144-5945",
+      "affiliation": {"@type": "Organization", "name": "University of Kragujevac, Faculty of Engineering"}
+    }
+  ],
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": ["MATLAB", "Python"],
+  "keywords": ["photovoltaics", "home battery", "energy management", "forecast value", "model predictive control", "reinforcement learning", "extreme learning machine", "dynamic tariffs"],
+  "citation": {
+    "@type": "ScholarlyArticle",
+    "name": "When Does Forecasting Pay Off For Residential PV-Battery Systems?",
+    "creativeWorkStatus": "Manuscript in preparation",
+    "author": [
+      {"@type": "Person", "givenName": "Cyril", "familyName": "Voyant", "@id": "https://orcid.org/0000-0003-0242-7377"},
+      {"@type": "Person", "givenName": "Milan", "familyName": "Despotovic", "@id": "https://orcid.org/0000-0003-3144-5945"},
+      {"@type": "Person", "givenName": "Maklewa", "familyName": "Agoundedemba"},
+      {"@type": "Person", "givenName": "Arafat", "familyName": "Fousseni"}
+    ]
+  }
+}

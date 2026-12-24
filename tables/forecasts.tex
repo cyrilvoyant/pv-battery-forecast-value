@@ -1,0 +1,21 @@
+\begin{table}[!ht]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\caption{Forecast errors over the test year at three horizons: \texttt{nRMSE} of the \texttt{ELM} and of persistence (Pers.), and $\texttt{NICE}^{\Sigma}$ (below 1: better than persistence). One model per series (\texttt{SISO}), median over the 12 panel homes. Retained: homes for which \texttt{SISO} feeds the controllers. Spot price AU: trained on the prices of 2024.}
+\label{tab:forecasts}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{0.5~h ahead} & \multicolumn{3}{c}{6~h ahead} & \multicolumn{3}{c}{24~h ahead} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Series & \texttt{ELM} & Pers. & $\texttt{NICE}^{\Sigma}$ & \texttt{ELM} & Pers. & $\texttt{NICE}^{\Sigma}$ & \texttt{ELM} & Pers. & $\texttt{NICE}^{\Sigma}$ & Retained \\
+\midrule
+\texttt{PV} & 0.37 & 0.48 & 0.79 & 0.73 & 2.34 & 0.30 & 0.74 & 0.93 & 0.85 & 10 of 12 \\
+Demand & 0.72 & 0.88 & 0.90 & 0.86 & 1.37 & 0.63 & 0.86 & 1.08 & 0.84 & 4 of 12 \\
+Spot price AU & -- & -- & 1.57 & -- & -- & 0.74 & -- & -- & 0.88 & all \\
+Spot price DE & -- & -- & 0.86 & -- & -- & 0.40 & -- & -- & 0.83 & all \\
+Spot price FR & -- & -- & 0.92 & -- & -- & 0.41 & -- & -- & 0.90 & all \\
+Spot price ES & -- & -- & 0.63 & -- & -- & 0.35 & -- & -- & 0.80 & all \\
+\bottomrule
+\end{tabular}
+\end{table}

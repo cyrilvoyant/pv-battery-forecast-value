@@ -1,0 +1,33 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\caption{Median $\eta$ on the 12 panel homes (P) and on the 12 new homes (N). Bold: best of the five compared controllers. Attainable: median saving of \texttt{LP}-perfect. $p$: two-sided paired Wilcoxon test of \texttt{ELM}$^{Q}$ against the named controller, one pair per home; not given for spot-only tariffs, where all homes face the same prices. $^{\dagger}$Trained on the prices of 2025 for the Australian tariffs too (Section~\ref{sec:protocol}).}
+\label{tab:resultats}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Europe} & \multicolumn{4}{c}{Australia} & \multicolumn{2}{c}{All tariffs} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(l){10-11}
+ & \multicolumn{2}{c}{Dynamic} & \multicolumn{2}{c}{Spot only} & \multicolumn{2}{c}{Dynamic} & \multicolumn{2}{c}{Spot only} & & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Controller & P & N & P & N & P & N & P & N & P & N \\
+\midrule
+\texttt{RBS} & \textbf{0.66} & \textbf{0.70} & 0.06 & 0.09 & 0.12 & 0.15 & 0.05 & 0.07 & 0.14 & 0.21 \\
+\texttt{RBS}-causal & 0.40 & 0.46 & 0.07 & 0.10 & 0.09 & 0.11 & 0.05 & 0.06 & 0.13 & 0.20 \\
+\texttt{ELM}$^{Q}$ & 0.56 & 0.65 & 0.68 & 0.69 & \textbf{0.64} & \textbf{0.64} & \textbf{0.56} & 0.54 & \textbf{0.65} & \textbf{0.65} \\
+\texttt{LP}-pred & 0.45 & 0.56 & \textbf{1.00} & \textbf{1.00} & 0.54 & 0.54 & \textbf{0.56} & \textbf{0.56} & 0.56 & 0.62 \\
+\texttt{LP}-pred$^{*}$ & 0.42 & 0.41 & \textbf{1.00} & \textbf{1.00} & 0.16 & 0.16 & 0.01 & 0.01 & 0.45 & 0.48 \\
+\midrule
+\multicolumn{11}{@{}l}{\textit{Diagnostic variants}} \\
+\texttt{LP}-live & 0.93 & 0.90 & 1.00 & 1.00 & 0.55 & 0.54 & 0.49 & 0.49 & 0.93 & 0.92 \\
+\texttt{ELM}-pred$^{*}$$^{\dagger}$ & 0.55 & 0.64 & 0.68 & 0.68 & 0.65 & 0.65 & 0.55 & 0.55 & 0.66 & 0.65 \\
+\texttt{ELM}-pred$^{\dagger}$ & 0.55 & 0.65 & 0.68 & 0.68 & 0.65 & 0.65 & 0.54 & 0.55 & 0.66 & 0.66 \\
+\texttt{ELM}-perfect$^{\dagger}$ & 0.55 & 0.61 & 0.68 & 0.67 & 0.68 & 0.70 & 0.62 & 0.62 & 0.66 & 0.67 \\
+\texttt{ELM}$^{Q}$-ahead$^{\dagger}$ & 0.56 & 0.64 & 0.84 & 0.83 & 0.60 & 0.63 & 0.53 & 0.55 & 0.67 & 0.78 \\
+\midrule
+Attainable, \texteuro{} a year & 230 & 301 & 308 & 308 & 762 & 775 & 741 & 741 & 308 & 379 \\
+$p$, against \texttt{RBS} & 0.003 & 0.20 & -- & -- & $<$0.001 & $<$0.001 & -- & -- & -- & -- \\
+$p$, against \texttt{LP}-pred & 0.03 & $<$0.001 & -- & -- & $<$0.001 & $<$0.001 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

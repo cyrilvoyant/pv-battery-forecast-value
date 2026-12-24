@@ -1,0 +1,49 @@
+home,tariff,variant,cost_eur
+4,dyn_AU/spot_AU,same training,115.938097
+4,dyn_AU/spot_AU,prices never seen,149.497221
+4,dyn_AU/spot_AU,prices seen,117.675360
+4,dyn_DE/spot_DE,same training,1523.769040
+4,dyn_DE/spot_DE,prices never seen,1516.098789
+4,dyn_DE/spot_DE,prices seen,1517.326111
+4,dyn_ES/spot_ES,same training,1048.728941
+4,dyn_ES/spot_ES,prices never seen,1049.221160
+4,dyn_ES/spot_ES,prices seen,1047.731923
+4,dyn_FR/spot_FR,same training,1031.994682
+4,dyn_FR/spot_FR,prices never seen,1033.470553
+4,dyn_FR/spot_FR,prices seen,1033.206678
+4,spot_AU/brut_AU,same training,-120.003377
+4,spot_AU/brut_AU,prices never seen,-105.036669
+4,spot_AU/brut_AU,prices seen,-131.610393
+4,spot_DE/brut_DE,same training,116.889611
+4,spot_DE/brut_DE,prices never seen,119.714086
+4,spot_DE/brut_DE,prices seen,111.852426
+4,spot_ES/brut_ES,same training,61.510913
+4,spot_ES/brut_ES,prices never seen,63.367926
+4,spot_ES/brut_ES,prices seen,63.236069
+4,spot_FR/brut_FR,same training,51.339512
+4,spot_FR/brut_FR,prices never seen,54.398303
+4,spot_FR/brut_FR,prices seen,50.042143
+54,dyn_AU/spot_AU,prices never seen,376.622320
+54,dyn_AU/spot_AU,prices seen,369.021330
+54,dyn_DE/spot_DE,prices never seen,1791.694542
+54,dyn_DE/spot_DE,prices seen,1793.501829
+54,spot_AU/brut_AU,prices never seen,60.455895
+54,spot_AU/brut_AU,prices seen,8.484139
+54,spot_DE/brut_DE,prices never seen,249.729505
+54,spot_DE/brut_DE,prices seen,244.032280
+191,dyn_AU/spot_AU,prices never seen,706.694572
+191,dyn_AU/spot_AU,prices seen,696.705274
+191,dyn_DE/spot_DE,prices never seen,2732.912952
+191,dyn_DE/spot_DE,prices seen,2734.560294
+191,spot_AU/brut_AU,prices never seen,273.167663
+191,spot_AU/brut_AU,prices seen,246.007903
+191,spot_DE/brut_DE,prices never seen,554.763992
+191,spot_DE/brut_DE,prices seen,547.872179
+240,dyn_AU/spot_AU,prices never seen,45.214309
+240,dyn_AU/spot_AU,prices seen,30.023796
+240,dyn_DE/spot_DE,prices never seen,1011.540797
+240,dyn_DE/spot_DE,prices seen,1009.381154
+240,spot_AU/brut_AU,prices never seen,-169.720516
+240,spot_AU/brut_AU,prices seen,-192.820344
+240,spot_DE/brut_DE,prices never seen,22.767150
+240,spot_DE/brut_DE,prices seen,19.064971

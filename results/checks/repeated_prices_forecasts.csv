@@ -1,0 +1,51 @@
+home,tariff,variant,cost_eur,eta
+4,dyn_AU/spot_AU,prices never seen,207.008,0.508697
+4,dyn_AU/spot_AU,same training,127.212,0.619026
+27,dyn_AU/spot_AU,prices never seen,334.289,0.597588
+27,dyn_AU/spot_AU,same training,299.44,0.640768
+36,dyn_AU/spot_AU,prices never seen,360.035,0.520565
+36,dyn_AU/spot_AU,same training,294.589,0.611177
+41,dyn_AU/spot_AU,prices never seen,102.097,0.50515
+41,dyn_AU/spot_AU,same training,30.1688,0.604559
+54,dyn_AU/spot_AU,prices never seen,416.967,0.571805
+54,dyn_AU/spot_AU,same training,370.86,0.628203
+73,dyn_AU/spot_AU,prices never seen,172.904,0.529305
+73,dyn_AU/spot_AU,same training,99.572,0.624348
+107,dyn_AU/spot_AU,prices never seen,279.031,0.530687
+107,dyn_AU/spot_AU,same training,210.162,0.622249
+109,dyn_AU/spot_AU,prices never seen,562.421,0.646772
+109,dyn_AU/spot_AU,same training,520.098,0.693273
+133,dyn_AU/spot_AU,prices never seen,461.474,0.525425
+133,dyn_AU/spot_AU,same training,403.29,0.599846
+166,dyn_AU/spot_AU,prices never seen,672.535,0.603313
+166,dyn_AU/spot_AU,same training,618.48,0.664806
+191,dyn_AU/spot_AU,prices never seen,748.314,0.602728
+191,dyn_AU/spot_AU,same training,708.86,0.645341
+198,dyn_AU/spot_AU,prices never seen,336.121,0.493449
+198,dyn_AU/spot_AU,same training,257.457,0.594617
+219,dyn_AU/spot_AU,prices never seen,56.1789,0.458519
+219,dyn_AU/spot_AU,same training,-25.4154,0.583103
+227,dyn_AU/spot_AU,prices never seen,160.02,0.504919
+227,dyn_AU/spot_AU,same training,94.689,0.596433
+231,dyn_AU/spot_AU,prices never seen,249.753,0.591745
+231,dyn_AU/spot_AU,same training,220.324,0.628494
+235,dyn_AU/spot_AU,prices never seen,156.347,0.5088
+235,dyn_AU/spot_AU,same training,91.7665,0.596976
+240,dyn_AU/spot_AU,prices never seen,86.6797,0.48613
+240,dyn_AU/spot_AU,same training,5.81985,0.605337
+244,dyn_AU/spot_AU,prices never seen,142.205,0.534751
+244,dyn_AU/spot_AU,same training,65.1702,0.634455
+253,dyn_AU/spot_AU,prices never seen,664.575,0.607303
+253,dyn_AU/spot_AU,same training,619.803,0.657681
+258,dyn_AU/spot_AU,prices never seen,323.004,0.547067
+258,dyn_AU/spot_AU,same training,267.116,0.622029
+261,dyn_AU/spot_AU,prices never seen,52.8599,0.481997
+261,dyn_AU/spot_AU,same training,-28.3438,0.600687
+263,dyn_AU/spot_AU,prices never seen,75.2256,0.521098
+263,dyn_AU/spot_AU,same training,-2.96835,0.62762
+267,dyn_AU/spot_AU,prices never seen,641.783,0.566109
+267,dyn_AU/spot_AU,same training,597.542,0.620911
+289,dyn_AU/spot_AU,prices never seen,412.176,0.585558
+289,dyn_AU/spot_AU,same training,378.394,0.626107
+4,spot_AU/brut_AU,prices never seen,-96.3046,0.516955
+4,spot_AU/brut_AU,same training,-181.327,0.63167
