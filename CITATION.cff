@@ -3,6 +3,8 @@ message: "If you use this code or these results, please cite the article below."
 title: "pv-battery-forecast-value: when does forecasting pay off for a home PV-battery system? (MATLAB and Python)"
 abstract: "Code, settings and results of a comparison of a simple rule, a policy learned offline and forecast-based predictive control for residential PV-battery systems, under eight European and Australian tariffs."
 type: software
+version: "1.0.0"
+date-released: "2026-12-25"
 license: MIT
 repository-code: "https://github.com/cyrilvoyant/pv-battery-forecast-value"
 keywords:

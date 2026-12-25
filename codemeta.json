@@ -21,6 +21,8 @@
     }
   ],
   "license": "https://spdx.org/licenses/MIT",
+  "version": "1.0.0",
+  "datePublished": "2026-12-25",
   "programmingLanguage": ["MATLAB", "Python"],
   "keywords": ["photovoltaics", "home battery", "energy management", "forecast value", "model predictive control", "reinforcement learning", "extreme learning machine", "dynamic tariffs"],
   "citation": {
