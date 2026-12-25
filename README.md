@@ -1,5 +1,7 @@
 # pv-battery-forecast-value
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25632871.svg)](https://doi.org/10.5281/zenodo.25632871) (all versions; v1.0.0: [10.5281/zenodo.25632872](https://doi.org/10.5281/zenodo.25632872))
+
 **Question.** A home has solar panels and a battery. Does it need forecasts of demand, PV and prices to use the battery well?
 
 **Short answer.** It depends on the tariff and on how predictable the demand is.
@@ -134,6 +136,6 @@ For a quick trial of the whole chain on a laptop: `mode_essai = true; run code/c
 
 ## Citation and license
 
-Please cite the article above ([`CITATION.cff`](CITATION.cff)). Code under the [MIT license](LICENSE), © 2026 Cyril Voyant. The results derived from the data sources follow the licenses listed in [`data/README.md`](data/README.md).
+Please cite the article above ([`CITATION.cff`](CITATION.cff)). The code and the results are archived on Zenodo: [doi:10.5281/zenodo.25632871](https://doi.org/10.5281/zenodo.25632871). Code under the [MIT license](LICENSE), © 2026 Cyril Voyant. The results derived from the data sources follow the licenses listed in [`data/README.md`](data/README.md).
 
 The large-scale computations were performed on the National Platform for Artificial Intelligence of the Republic of Serbia, operated by the Office for Information Technologies and e-Government.

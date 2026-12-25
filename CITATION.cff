@@ -7,6 +7,14 @@ version: "1.0.0"
 date-released: "2026-12-25"
 license: MIT
 repository-code: "https://github.com/cyrilvoyant/pv-battery-forecast-value"
+doi: "10.5281/zenodo.25632871"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25632871"
+    description: "Concept DOI (all versions, Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.25632872"
+    description: "Version DOI of v1.0.0 (Zenodo)"
 keywords:
   - photovoltaics
   - home battery
