@@ -8,7 +8,7 @@
 
 - *Purchase and export prices equal, published a day ahead*: no demand or PV forecast is needed. A plan made with the published prices matches perfect foresight.
 - *Export paid much less than purchase, as on European dynamic tariffs*: demand errors cost most. A single home does better with a simple rule; with 24 homes behind one meter, demand becomes predictable and forecasts win.
-- *Prices known only after each interval, as in Australia*: a policy learned offline needs no forecast. It does better than the plan made with forecasts, or about as well when purchase and export prices are equal.
+- *Prices known only after each interval, as in Australia*: a policy learned offline needs no explicit forecast. It does better than the plan made with forecasts, or about as well when purchase and export prices are equal.
 
 This repository holds the code, the settings and the results behind the article:
 
@@ -23,7 +23,7 @@ The same 10-kWh battery is run every half-hour, for one year, by controllers tha
 | Controller | What it knows | How it decides |
 |---|---|---|
 | **RBS**, a rule | the current surplus | stores the PV surplus, uses it later |
-| **ELM^Q**, a learned policy | the past 24 h and the calendar, no forecast | best of four actions, learned offline (fitted Q-iteration, one random hidden layer) |
+| **ELM^Q**, a learned policy | the past 24 h and the calendar, no explicit forecast | best of four actions, learned offline (fitted Q-iteration, one random hidden layer) |
 | **LP-pred**, predictive control | forecasts of the next 24 h | a linear program every half-hour |
 | **LP-perfect**, the reference | the whole year in advance | one linear program over the year |
 
